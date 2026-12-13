@@ -20,7 +20,7 @@ img{width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 6px 22p
 .grid b{display:block;font:700 18px Georgia,serif;color:var(--p);margin-bottom:2px}
 ul.ok{list-style:none;padding:0;margin:14px 0}ul.ok li{padding:7px 0 7px 32px;position:relative}ul.ok li:before{content:"✓";position:absolute;left:4px;color:var(--g);font-weight:700}
 .box{background:var(--w);border:2px solid var(--g);border-radius:20px;padding:24px 20px;margin:32px 0;text-align:center}
-.price{font:800 54px/1 system-ui,sans-serif;color:var(--p);margin:6px 0}.price small{font-size:18px;font-weight:600;color:#5a4d63}
+.price{font:800 54px/1 system-ui,sans-serif;color:var(--p);margin:6px 0}.price small{font-size:17px;font-weight:600;color:#5a4d63;display:block;margin-top:6px}.price{font-size:42px}
 .once{font:15px system-ui,sans-serif;color:#5a4d63;margin:0}
 .seal{background:#f3efe2;border-radius:14px;padding:16px;margin:18px 0;font:16px/1.5 system-ui,sans-serif}
 details{border-top:1px solid #e0d2ae;padding:14px 2px}details:last-of-type{border-bottom:1px solid #e0d2ae}
@@ -50,21 +50,21 @@ footer{font:13px/1.6 system-ui,sans-serif;color:#7a6e80;text-align:center;margin
 <h2>Para quién es</h2>
 <div class="grid"><div><b>Primera Comunión</b>Grupos que se preparan para recibirla</div><div><b>Confirmación</b>Adolescentes y jóvenes</div><div><b>Catequistas nuevos</b>Sin experiencia, sin miedo</div><div><b>Catequistas con años</b>Más tiempo para lo que importa</div></div>
 <ul class="ok"><li>Parroquias, colegios y grupos pequeños</li><li>También para catequesis en casa con la familia</li><li>No necesitas internet en el salón: todo se imprime</li></ul>
-<div class="box"><div class="once">Kit completo · pago único</div><div class="price"><span id="pr">US$ 9.90</span></div><p class="once">Sin mensualidades. Es tuyo para siempre.</p><a class="btn comprar " href="comprar/">Quiero mi Kit del Catequista<small>Pago único · Acceso por correo · Garantía de 7 días</small></a></div>
+<div class="box"><div class="once">Kit completo · pago único</div><div class="price"><span id="pr">US$ 7.30 + impuestos de tu país</span></div><p class="once">Sin mensualidades. Es tuyo para siempre.</p><a class="btn comprar " href="comprar/">Quiero mi Kit del Catequista<small>Pago único · Acceso por correo · Garantía de 7 días</small></a></div>
 <div class="seal"><b>Garantía de 7 días.</b> Descarga el material, revísalo con calma. Si no es lo que esperabas, te devolvemos tu dinero. Sin preguntas difíciles.</div>
 <h2>Preguntas frecuentes</h2>
 <details><summary>¿Cómo lo recibo?</summary><p>Cuando se confirma tu pago, te llega un correo con el acceso para descargar todos los archivos. Revisa también tu carpeta de spam.</p></details>
 <details><summary>¿En qué formato viene?</summary><p>Todo en PDF, listo para leer en el celular, la tablet o la computadora.</p></details>
 <details><summary>¿Se puede imprimir?</summary><p>Sí. Los archivos están pensados para imprimir en casa, en una papelería o en la parroquia. Son hojas sueltas para el grupo.</p></details>
 <details><summary>¿Cómo puedo pagar?</summary><p>Con tarjeta de crédito o débito. Según tu país, la pantalla de pago también puede ofrecer SPEI, OXXO u otro pago en efectivo. Lo ves al momento de pagar.</p></details>
-<details><summary>¿El precio está en dólares?</summary><p>Sí, se cobra en dólares estadounidenses y tu banco lo convierte a tu moneda al tipo de cambio del día.</p></details>
+<details><summary>¿Cuánto pago en mi país?</summary><p>El precio base es de US$ 7.30. Tu total final es <b class="pr3"></b>. La pantalla de pago te lo muestra antes de confirmar, en tu moneda cuando aplica.</p></details>
 <details><summary>¿Y si no me sirve?</summary><p>Tienes 7 días de garantía para pedir la devolución desde la misma plataforma de pago.</p></details>
 <a class="btn comprar " href="comprar/">Quiero mi Kit del Catequista<small>Pago único · Acceso por correo · Garantía de 7 días</small></a>
 <footer>Kit del Catequista · Material catequético en PDF<br><a href="privacidad/">Privacidad</a><br>Esta página no está afiliada a Meta ni a Facebook.</footer>
 </main>
 <div class="sticky" id="st"><a class="btn comprar" href="comprar/">Quiero mi Kit · <span class="pr2"></span></a></div>
-<script>(function(){var K=window.KIT||{},pr="US$ "+K.precio;
-document.getElementById("pr").textContent=pr;document.querySelector(".pr2").textContent=pr;
+<script>(function(){var K=window.KIT||{},pr=window.kitPrecio(),ph=window.kitPrecioHtml();
+document.getElementById("pr").innerHTML=ph;document.querySelector(".pr2").textContent=pr;document.querySelector(".pr3").textContent=pr;
 var a=new URLSearchParams(location.search).get("a");
 if(a==="c1"){document.getElementById("h1").textContent="Tu encuentro de catequesis, listo para esta semana.";
 document.getElementById("sub").textContent="Adviento y Navidad ya planeados, y los 52 encuentros del año con su cuaderno para imprimir. Tú solo catequizas.";document.title="Kit del Catequista · Tu encuentro de catequesis, listo"}
