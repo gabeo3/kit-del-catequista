@@ -35,5 +35,4 @@ footer{font:13px/1.6 system-ui,sans-serif;color:#7a6e80;text-align:center;margin
 <script>(function(){var u=window.kitUrl&&kitUrl(),K=window.KIT||{};
 if(!u){document.getElementById("m").textContent="Estamos terminando de activar el pago. Vuelve en unas horas.";var g=document.getElementById("go");g.textContent="Volver";g.style.display="block";return}
 document.getElementById("go").href=u;document.getElementById("go").style.display="block";
-window.kitTrack&&kitTrack("InitiateCheckout",{value:parseFloat(K.precio),currency:K.moneda});
 setTimeout(function(){location.replace(u)},400)})();</script></body></html>
